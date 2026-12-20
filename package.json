@@ -1,0 +1,14 @@
+{
+  "name": "notepad",
+  "version": "1.0.0",
+  "description": "simple notepad",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "linkui",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
